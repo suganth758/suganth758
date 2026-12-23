@@ -28,13 +28,6 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suganth758&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
----
-
-## 🔥 GitHub Contribution Streak
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=suganth758&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
