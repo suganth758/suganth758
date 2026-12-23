@@ -24,7 +24,6 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=suganth758&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suganth758&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
@@ -35,7 +34,7 @@
 
 I'm currently working on improving my development skills and building practical projects.
 
-More projects coming soon!
+Focusing on AI related areas building skills!
 
 ---
 
