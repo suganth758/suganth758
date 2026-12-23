@@ -16,7 +16,7 @@
 ## 🛠️ Tech Stack & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,ai,mongoDB,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,ai,mongodb,git,github,vscode" />
 </p>
 
 ---
