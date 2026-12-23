@@ -9,14 +9,14 @@
 - 💡 Interested in Software Development and Web Technologies.
 - 🎯 Aspiring to become a professional Software Developer.
 - 🚀 Passionate about learning new technologies and building projects.
-- 📍 India
+- 📍 Dindigul-India
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,ai,mongoDB,git,github,vscode" />
 </p>
 
 ---
