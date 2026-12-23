@@ -48,6 +48,8 @@ Focusing on AI related areas building skills!
 
 <p align="left">
 <a href="https://github.com/suganth758">
+  <a href="www.linkedin.com/in/suganth-chandrasekaran">
+    <a href="https://suganthportfolio-ten.vercel.app/">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
@@ -55,6 +57,6 @@ Focusing on AI related areas building skills!
 ---
 
 <p align="center">
-### 💬 "Learning Today, Building Tomorrow."
+###  "Learning Today, Building Tomorrow."
 ⭐ Thanks for visiting my GitHub profile!
 </p>
